@@ -8,9 +8,9 @@ import java.util.List;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class ThemeFavoriteManager {
-    private static e a;
+    private static ThemeFavoriteManager a;
     private List<a> b = new ArrayList();
-    private u c;
+    private ThemeDatabaseHelper c;
 
     public interface a {
         void a(ThemeModel kVar);
@@ -18,9 +18,9 @@ public class ThemeFavoriteManager {
         void b(ThemeModel kVar);
     }
 
-    public static synchronized e a() {
+    public static synchronized ThemeFavoriteManager a() {
         if (a == null) {
-            a = new e();
+            a = new ThemeFavoriteManager();
         }
         return a;
     }
@@ -28,9 +28,9 @@ public class ThemeFavoriteManager {
     private ThemeFavoriteManager() {
     }
 
-    private u b(Context context) {
+    private ThemeDatabaseHelper b(Context context) {
         if (this.c == null) {
-            this.c = new u(com.tsf.extend.AppContextHolder.b());
+            this.c = new ThemeDatabaseHelper(com.tsf.extend.AppContextHolder.b());
         }
         return this.c;
     }
@@ -56,7 +56,7 @@ public class ThemeFavoriteManager {
         if (kVar == null || kVar.g() == null) {
             return false;
         }
-        String strF = ((kVar instanceof b) && ((B) kVar).e()) ? ((B) kVar).f() : kVar.g();
+        String strF = ((kVar instanceof DiyWallpaperProvider) && ((DiyWallpaperProvider) kVar).e()) ? ((DiyWallpaperProvider) kVar).f() : kVar.g();
         b();
         boolean z = b(context).getWritableDatabase().delete("favorite_theme", "package_name=?", new String[]{strF}) > 0;
         if (z) {
@@ -114,7 +114,7 @@ public class ThemeFavoriteManager {
         return null;
     }
 
-    public void a(A aVar) {
+    public void a(a aVar) {
         synchronized (this.b) {
             if (!this.b.contains(aVar)) {
                 this.b.add(aVar);
@@ -122,7 +122,7 @@ public class ThemeFavoriteManager {
         }
     }
 
-    public void b(A aVar) {
+    public void b(a aVar) {
         synchronized (this.b) {
             this.b.remove(aVar);
         }

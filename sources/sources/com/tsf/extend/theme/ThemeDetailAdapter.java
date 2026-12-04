@@ -43,9 +43,9 @@ public class ThemeDetailAdapter extends BaseAdapter {
     }
 
     public static class c {
-        public B a = new B();
-        public B b = new B();
-        public B c = new B();
+        public b a = new b();
+        public b b = new b();
+        public b c = new b();
     }
 
     public ThemeDetailAdapter(Context context) {
@@ -77,7 +77,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
     }
 
     public c a(View view) {
-        C cVar = new C();
+        c cVar = new c();
         cVar.a.a = view.findViewById(ResourceIds.e.left_layout);
         cVar.a.c = (ImageView) view.findViewById(ResourceIds.e.theme_img_left);
         cVar.a.d = (TextView) view.findViewById(ResourceIds.e.theme_name_left);
@@ -114,7 +114,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
         return cVar;
     }
 
-    public void a(int i, View view, C cVar) {
+    public void a(int i, View view, c cVar) {
         if (i == getCount() - 1) {
             view.setPadding(view.getPaddingLeft(), view.getPaddingTop(), view.getPaddingRight(), view.getPaddingTop());
         } else {
@@ -152,7 +152,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
         a(imageView, kVar, this.b);
     }
 
-    private k b(int i, int i2) {
+    private ThemeModel b(int i, int i2) {
         List<ThemeModel> listA = a();
         if (listA == null || (i * 3) + i2 >= listA.size()) {
             return null;
@@ -160,14 +160,14 @@ public class ThemeDetailAdapter extends BaseAdapter {
         return listA.get((i * 3) + i2);
     }
 
-    private class A implements a.InterfaceC0048a<Pair<String, Bitmap>> {
+    private class A implements BaseDataProvider.InterfaceC0048a<Pair<String, Bitmap>> {
         private A() {
         }
 
         @Override // com.tsf.extend.base.d.BaseDataProvider.InterfaceC0048a
         public void a(JSONObject jSONObject, Pair<String, Bitmap> pair) {
             if (pair != null && pair.first != null && pair.second != null) {
-                for (C cVar : ad.this.a) {
+                for (c cVar : ThemeDetailAdapter.this.a) {
                     a(pair, cVar.a);
                     a(pair, cVar.b);
                     a(pair, cVar.c);
@@ -175,7 +175,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
             }
         }
 
-        private void a(Pair<String, Bitmap> pair, B bVar) {
+        private void a(Pair<String, Bitmap> pair, b bVar) {
             if (pair != null && bVar != null && bVar.c != null && bVar.c.getTag() != null && ((String) pair.first).equals(bVar.c.getTag())) {
                 bVar.c.setImageBitmap((Bitmap) pair.second);
             }
@@ -186,10 +186,10 @@ public class ThemeDetailAdapter extends BaseAdapter {
         }
     }
 
-    private void a(aq aqVar, final ImageView imageView) {
-        ThemeDataProvider.h().a(aqVar.g(), aqVar, new a.InterfaceC0048a<v.b>() { // from class: com.tsf.extend.theme.ad.1
+    private void a(AbstractThemeProvider aqVar, final ImageView imageView) {
+        ThemeDataProvider.h().a(aqVar.g(), aqVar, new BaseDataProvider.InterfaceC0048a<ThemeDataProvider.b>() { // from class: com.tsf.extend.theme.ad.1
             @Override // com.tsf.extend.base.d.BaseDataProvider.InterfaceC0048a
-            public void a(JSONObject jSONObject, final v.b bVar) {
+            public void a(JSONObject jSONObject, final ThemeDataProvider.b bVar) {
                 if (imageView != null && bVar != null && bVar.a != null && bVar.a.equals(imageView.getTag())) {
                     imageView.post(new Runnable() { // from class: com.tsf.extend.theme.ad.1.1
                         @Override // java.lang.Runnable
@@ -201,12 +201,12 @@ public class ThemeDetailAdapter extends BaseAdapter {
             }
 
             @Override // com.tsf.extend.base.d.BaseDataProvider.InterfaceC0048a
-            public void a(JSONObject jSONObject, int i, v.b bVar) {
+            public void a(JSONObject jSONObject, int i, ThemeDataProvider.b bVar) {
             }
         }, 2, 0);
     }
 
-    private void a(ThemeModel kVar, ImageView imageView, a.InterfaceC0048a interfaceC0048a) {
+    private void a(ThemeModel kVar, ImageView imageView, BaseDataProvider.InterfaceC0048a interfaceC0048a) {
         String str = null;
         if (kVar.t() != null && kVar.t().get(0) != null) {
             str = kVar.t().get(0);
@@ -217,7 +217,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
                 imageView.setImageBitmap(bitmapA);
             } else {
                 imageView.setTag(str);
-                ThemeDataProvider.h().a(str, imageView, (a.InterfaceC0048a<Pair<String, Bitmap>>) interfaceC0048a, imageView.getWidth(), imageView.getHeight());
+                ThemeDataProvider.h().a(str, imageView, (BaseDataProvider.InterfaceC0048a<Pair<String, Bitmap>>) interfaceC0048a, imageView.getWidth(), imageView.getHeight());
             }
         }
     }
@@ -268,7 +268,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
         }
     }
 
-    public void a(ImageView imageView, ThemeModel kVar, a.InterfaceC0048a interfaceC0048a) {
+    public void a(ImageView imageView, ThemeModel kVar, BaseDataProvider.InterfaceC0048a interfaceC0048a) {
         if (kVar.o()) {
             a(kVar, imageView);
         } else if (kVar instanceof AbstractThemeProvider) {
@@ -289,7 +289,7 @@ public class ThemeDetailAdapter extends BaseAdapter {
 
     @Override // android.widget.Adapter
     /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-    public k getItem(int i) {
+    public ThemeModel getItem(int i) {
         return this.h.get(i);
     }
 
@@ -300,13 +300,13 @@ public class ThemeDetailAdapter extends BaseAdapter {
 
     @Override // android.widget.Adapter
     public View getView(int i, View view, ViewGroup viewGroup) {
-        C cVarA;
+        c cVarA;
         if (view == null) {
             view = a(i, getItem(i), viewGroup);
             cVarA = a(view);
             view.setTag(cVarA);
         } else {
-            cVarA = (C) view.getTag();
+            cVarA = (c) view.getTag();
         }
         a(i, view, cVarA);
         return view;

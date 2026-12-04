@@ -790,6 +790,27 @@ Verified each against smali/v382/ledger before touching:
 - Output: `docs/build-output-iter41.txt`. Regressions: none. Confidence:
   HIGH throughout.
 
+## Iteration 43 — favorite manager + detail adapter [S]
+
+- Two hotspot files from iter42 histogram; prior investigator sessions were
+  lost to an unavailable model, so both were re-verified directly against
+  smali twins (`e.smali`, `ad.smali`/`ad$a.smali`) + ledger.
+- `ThemeFavoriteManager` (`e`): self-type ×3, `u`→`ThemeDatabaseHelper`
+  (ledger + SQLiteOpenHelper super), `A`→inner `a` (smali `e$a` method
+  parity), plus latent `b`/`B`→`DiyWallpaperProvider` at the instanceof
+  (smali `Lcom/tsf/extend/theme/b;` with `e()Z`/`f()String` + ledger row).
+  CLEAN.
+- `ThemeDetailAdapter` (`ad`): `a.InterfaceC0048a`→
+  `BaseDataProvider.InterfaceC0048a` ×5 (smali `base/d/a$a`), holder
+  `B`→`b` and group `C`→`c` (smali `ad$b`/`ad$c`), `ad.this` qualifier,
+  `k`→`ThemeModel` ×2, `aq`→`AbstractThemeProvider`, `v.b`→
+  `ThemeDataProvider.b` ×3 (ledger `v`→ThemeDataProvider). CLEAN.
+- Cap lesson reinforced: iter42's 100-unique-error ceiling hid the
+  `B`/`C`/`v.b` sites entirely (only 5 of ~15 errors surfaced), so fixes
+  were driven by the smali inventory, not the log histogram.
+- Output: `docs/build-output-iter43.txt`. Regressions: none. Confidence:
+  HIGH throughout.
+
 ## Iteration 39 — parallel round #9: provider, renderables, spring twins [S]
 
 - Three investigators (smali descriptors + ledger + twins, all verified).
