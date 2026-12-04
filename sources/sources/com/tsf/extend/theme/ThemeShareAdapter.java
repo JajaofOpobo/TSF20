@@ -45,11 +45,11 @@ public class ThemeShareAdapter extends BaseAdapter {
 
     @Override // android.widget.Adapter
     public View getView(int i, View view, ViewGroup viewGroup) {
-        A aVar;
+        a aVar;
         LayoutInflater layoutInflater = (LayoutInflater) this.b.getSystemService("layout_inflater");
         if (view == null) {
             view = layoutInflater.inflate(ResourceIds.C0052f.theme_diy_share_item, (ViewGroup) null);
-            aVar = new A();
+            aVar = new a();
             aVar.a = (ImageView) view.findViewById(ResourceIds.e.icon);
             aVar.b = (TextView) view.findViewById(ResourceIds.e.app_name);
             if (d == null) {
@@ -58,7 +58,7 @@ public class ThemeShareAdapter extends BaseAdapter {
             aVar.b.setTypeface(d);
             view.setTag(aVar);
         } else {
-            aVar = (A) view.getTag();
+            aVar = (a) view.getTag();
         }
         ThemeShareItem anVar = (ThemeShareItem) getItem(i);
         aVar.a.setImageDrawable(anVar.b());

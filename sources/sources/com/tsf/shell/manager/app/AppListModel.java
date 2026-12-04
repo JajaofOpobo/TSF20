@@ -102,7 +102,7 @@ public class AppListModel {
         return null;
     }
 
-    public com.tsf.shell.f.i.b.e.DrawerItemVisual a(f fVar) {
+    public com.tsf.shell.f.i.b.e.DrawerItemVisual a(LauncherAppInfo fVar) {
         for (com.tsf.shell.f.i.b.e.DrawerItemVisual gVar : this.b) {
             if (gVar.bd() == fVar) {
                 return gVar;

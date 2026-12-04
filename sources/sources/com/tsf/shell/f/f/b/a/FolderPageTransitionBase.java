@@ -9,7 +9,7 @@ import com.tsf.shell.f.f.PageAnimationState;
 import java.util.ArrayList;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
-public class FolderPageTransitionBase extends i implements com.tsf.shell.f._d.e.DashRendererBase.InterfaceC0090a {
+public class FolderPageTransitionBase extends ItemPageTransition implements com.tsf.shell.f._d.e.DashRendererBase.InterfaceC0090a {
     private com.tsf.shell.f._d.e.DashRendererBase b;
 
     public FolderPageTransitionBase(int i, boolean z) {
@@ -21,16 +21,16 @@ public class FolderPageTransitionBase extends i implements com.tsf.shell.f._d.e.
     }
 
     @Override // com.tsf.shell.f.f.PageTransitionEffect
-    public void a(g gVar, float f) {
+    public void a(WorkspacePage gVar, float f) {
     }
 
     @Override // com.tsf.shell.f.f.PageTransitionEffect
-    public boolean a(g gVar, com.censivn.C3DEngine.b.f.ninepatch.NinePatchRenderable aVar) {
+    public boolean a(WorkspacePage gVar, com.censivn.C3DEngine.b.f.ninepatch.NinePatchRenderable aVar) {
         return false;
     }
 
     @Override // com.tsf.shell.f.f.PageTransitionEffect
-    public void a(g gVar, boolean z) {
+    public void a(WorkspacePage gVar, boolean z) {
         if (gVar.t() == -1) {
             final h hVar = (h) gVar;
             hVar.aB();
@@ -49,7 +49,7 @@ public class FolderPageTransitionBase extends i implements com.tsf.shell.f._d.e.
     }
 
     @Override // com.tsf.shell.f.f.PageTransitionEffect
-    public void b(g gVar, boolean z) {
+    public void b(WorkspacePage gVar, boolean z) {
         if (gVar.t() == -1) {
             h hVar = (h) gVar;
             hVar.c((Runnable) null, true);
@@ -58,7 +58,7 @@ public class FolderPageTransitionBase extends i implements com.tsf.shell.f._d.e.
     }
 
     @Override // com.tsf.shell.f.f.PageTransitionEffect
-    public void b(g gVar, float f) {
+    public void b(WorkspacePage gVar, float f) {
         if (gVar.t() == -1) {
             gVar.dispatchDraw();
             return;

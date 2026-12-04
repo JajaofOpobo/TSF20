@@ -6,14 +6,15 @@ import com.tsf.shell.f.f.b.StackTransition;
 import com.tsf.shell.f.f.b.SmoothTransition;
 import com.tsf.shell.f.f.b.WaveTransition;
 import com.tsf.shell.f.f.b.WindmillTransition;
+import com.tsf.shell.manager.app.LauncherAppInfo;
 import com.tsf.shell.theme.inside.mix.menu.item.ThemeFeaturedMenu;
 import java.util.ArrayList;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class TransitionRegistry {
-    public D a;
-    public e b;
-    private TransitionConfig.b c;
+    public ItemTransitionManager a;
+    public TransitionConfig b;
+    private WindowManager.b c;
     private ArrayList<LauncherAppInfo> d = new ArrayList<>();
     private ArrayList<LauncherAppInfo> e;
 
@@ -24,7 +25,7 @@ public class TransitionRegistry {
     }
 
     public TransitionRegistry() {
-        this.d.add(new r(0, false));
+        this.d.add(new SmoothTransition(0, false));
         this.d.add(new com.tsf.shell.f.f.b.ClothTransition(190, false));
         this.d.add(new com.tsf.shell.f.f.b.CylinderTransition(10, true));
         this.d.add(new com.tsf.shell.f.f.b.FoldPageTransition(180, true));
@@ -37,11 +38,11 @@ public class TransitionRegistry {
         this.d.add(new com.tsf.shell.f.f.b.CubeOutsideTransition(40, false));
         this.d.add(new com.tsf.shell.f.f.b.CubeInsideTransition(50, false));
         this.d.add(new com.tsf.shell.f.f.b.FlipTransition(90, false));
-        this.d.add(new p(120, false));
+        this.d.add(new SlopeOutsideTransition(120, false));
         this.d.add(new com.tsf.shell.f.f.b.SlopeInsideTransition(ThemeFeaturedMenu.NOTIF_POINT_VERSION_CODE_130, false));
-        this.d.add(new t(140, false));
-        this.d.add(new s(20, false));
-        this.d.add(new q(60, false));
+        this.d.add(new WindmillTransition(140, false));
+        this.d.add(new WaveTransition(20, false));
+        this.d.add(new StackTransition(60, false));
         this.d.add(new com.tsf.shell.f.f.b.ScaleInOutTransition(70, false));
         this.d.add(new com.tsf.shell.f.f.b.WaveZoomOutTransition(30, false));
         this.e = new ArrayList<>();

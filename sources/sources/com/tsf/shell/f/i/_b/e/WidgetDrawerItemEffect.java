@@ -22,7 +22,7 @@ public class WidgetDrawerItemEffect extends WidgetDrawerItemVisual {
         this.a.a();
     }
 
-    public void a(g gVar) {
+    public void a(WidgetDrawerItemVisual gVar) {
         this.a = gVar.bd();
         this.k.textures().removeAll();
         this.k.textures().addElement(this.a.d);

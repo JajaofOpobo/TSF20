@@ -1,9 +1,10 @@
 package com.tsf.shell.f.f;
 
+import com.tsf.shell.manager.app.LauncherAppInfo;
 import java.util.ArrayList;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
-public class TransitionConfig extends TransitionManager<l> {
+public class TransitionConfig extends TransitionManager<PageTransitionEffect> {
     private boolean a;
     private boolean b;
     private boolean c;
@@ -33,10 +34,10 @@ public class TransitionConfig extends TransitionManager<l> {
     }
 
     @Override // com.tsf.shell.f.f.TransitionManager
-    public void a(l lVar) {
+    public void a(PageTransitionEffect lVar) {
     }
 
-    public void b(l lVar) {
+    public void b(PageTransitionEffect lVar) {
         if (this.a) {
             a((TransitionRenderer) lVar);
             this.b = true;

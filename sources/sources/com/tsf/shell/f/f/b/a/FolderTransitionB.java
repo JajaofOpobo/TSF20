@@ -2,6 +2,7 @@ package com.tsf.shell.f.f.b.a;
 
 import com.censivn.C3DEngine.api.element.Number3d;
 import com.censivn.C3DEngine.b.f.IRenderable;
+import com.tsf.shell.f.f.ItemPageTransition;
 import com.tsf.shell.f.f.a.FolderPage;
 import java.util.ArrayList;
 
@@ -17,8 +18,8 @@ public class FolderTransitionB extends FolderPageTransitionBase {
     }
 
     @Override // com.tsf.shell.f.f.b.a.FolderPageTransitionBase
-    public void a(ArrayList<i> arrayList, boolean z, Runnable runnable) {
-        i iVar = arrayList.size() > 0 ? arrayList.get((int) (Math.random() * ((double) arrayList.size()))) : null;
+    public void a(ArrayList<ItemPageTransition> arrayList, boolean z, Runnable runnable) {
+        ItemPageTransition iVar = arrayList.size() > 0 ? arrayList.get((int) (Math.random() * ((double) arrayList.size()))) : null;
         com.censivn.C3DEngine.b.g.TweenParams dVar = null;
         for (int i = 0; i < arrayList.size(); i++) {
             i iVar2 = arrayList.get(i);
@@ -66,7 +67,7 @@ public class FolderTransitionB extends FolderPageTransitionBase {
         }
     }
 
-    private com.censivn.C3DEngine.b.g.TweenParams a(i iVar, float f, float f2, boolean z) {
+    private com.censivn.C3DEngine.b.g.TweenParams a(ItemPageTransition iVar, float f, float f2, boolean z) {
         com.censivn.C3DEngine.b.g.TweenUtils.a(iVar);
         if (z) {
             com.censivn.C3DEngine.b.g.TweenParams dVar = new com.censivn.C3DEngine.b.g.TweenParams();
@@ -120,7 +121,7 @@ public class FolderTransitionB extends FolderPageTransitionBase {
     }
 
     @Override // com.tsf.shell.f.f.b.a.FolderPageTransitionBase
-    public void b(ArrayList<i> arrayList, boolean z, Runnable runnable) {
+    public void b(ArrayList<ItemPageTransition> arrayList, boolean z, Runnable runnable) {
         com.censivn.C3DEngine.b.g.TweenParams dVar;
         com.censivn.C3DEngine.b.g.TweenParams dVar2;
         int i;

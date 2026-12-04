@@ -9,7 +9,7 @@ import com.tsf.shell.f.e.ToggleRowItem;
 public class BlurSettingsMenu extends com.tsf.shell.f.e._g.a.MenuItemConfig {
     private BaseRenderable a;
     private ToggleRowItem b;
-    private h c;
+    private TextIconRenderer c;
     private int d;
 
     public Object c() {

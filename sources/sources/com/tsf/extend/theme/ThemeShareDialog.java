@@ -41,8 +41,8 @@ public class ThemeShareDialog extends Dialog {
             @Override // android.view.View
             protected void onConfigurationChanged(Configuration configuration) {
                 super.onConfigurationChanged(configuration);
-                if (configuration.orientation != am.this.b) {
-                    am.this.dismiss();
+                if (configuration.orientation != ThemeShareDialog.this.b) {
+                    ThemeShareDialog.this.dismiss();
                 }
             }
         });
@@ -111,8 +111,8 @@ public class ThemeShareDialog extends Dialog {
             this.c.setOnItemClickListener(new AdapterView.OnItemClickListener() { // from class: com.tsf.extend.theme.ThemeShareDialog.2
                 @Override // android.widget.AdapterView.OnItemClickListener
                 public void onItemClick(AdapterView<?> adapterView, View view, int i, long j) {
-                    am.this.d.a(adapterView, view, i, j);
-                    am.this.dismiss();
+                    ThemeShareDialog.this.d.a(adapterView, view, i, j);
+                    ThemeShareDialog.this.dismiss();
                 }
             });
         }

@@ -9,7 +9,7 @@ import com.tsf.b;
 import com.tsf.shell.utils.GraphicsEngineBridge;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
-public class PreferenceItemF extends i {
+public class PreferenceItemF extends PanelGroupRenderer {
     private com.censivn.C3DEngine.b.e.IconButtonRenderer a;
     private ActionButtonRenderer b;
     private int c;

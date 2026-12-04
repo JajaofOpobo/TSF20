@@ -1,6 +1,7 @@
 package com.tsf.shell.f.f.b.a;
 
 import com.censivn.C3DEngine.b.f.IRenderable;
+import com.tsf.shell.f.f.ItemPageTransition;
 import java.util.ArrayList;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
@@ -15,12 +16,12 @@ public class FolderTransitionF extends FolderPageTransitionBase {
     }
 
     @Override // com.tsf.shell.f.f.b.a.FolderPageTransitionBase
-    public void a(ArrayList<i> arrayList, boolean z, Runnable runnable) {
+    public void a(ArrayList<ItemPageTransition> arrayList, boolean z, Runnable runnable) {
         a(arrayList, z, this.b, runnable);
     }
 
     @Override // com.tsf.shell.f.f.b.a.FolderPageTransitionBase
-    public void b(ArrayList<i> arrayList, boolean z, Runnable runnable) {
+    public void b(ArrayList<ItemPageTransition> arrayList, boolean z, Runnable runnable) {
         com.censivn.C3DEngine.b.g.TweenParams dVar;
         com.censivn.C3DEngine.b.g.TweenParams dVar2 = null;
         for (i iVar : arrayList) {

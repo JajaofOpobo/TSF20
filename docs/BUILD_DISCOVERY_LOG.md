@@ -837,6 +837,35 @@ Verified each against smali/v382/ledger before touching:
 - Output: `docs/build-output-iter44.txt`. 24 files CLEAN. Regressions:
   none. Confidence: HIGH throughout.
 
+## Iteration 45 — transitions, share-dialog hidden sites, drawer/item cleanup [S]
+
+- Late ThemeShareDialog investigator returned after iter44 and confirmed the
+  applied fixes while exposing four hidden `am.this` body sites (cap-suppressed
+  in every prior log); fixed to `ThemeShareDialog.this` plus the adjacent
+  `ThemeShareAdapter` `A`→inner-`a` body refs ×3.
+- Transition cluster: `TransitionConfig` `l`→PageTransitionEffect + missing
+  LauncherAppInfo import; `TransitionRegistry` `D`→ItemTransitionManager,
+  `e`→TransitionConfig, `c`→`WindowManager.b` (not TransitionConfig.b), and
+  five bare ctor letters (`r/p/t/s/q`) →Smooth/SlopeOutside/Windmill/Wave/
+  StackTransition; `FolderPageTransitionBase` `i`→ItemPageTransition +
+  `g`→WorkspacePage ×5; `FolderTransitionC/A/B/E/F` `i`→ItemPageTransition
+  (2–4 sites each); `ItemTransitionManager` `l`→PageTransitionEffect ×4 +
+  LauncherAppInfo import.
+- Drawer/item cleanup: `PreferenceItemF` `i`→PanelGroupRenderer (smali
+  `b/e/i` super); `BlurSettingsMenu` `h`→TextIconRenderer;
+  `AppWidgetHostManager` `f`→AppPreviewLabel (smali param descriptor);
+  `AppListModel` `f`→LauncherAppInfo; `WidgetDrawerItemEffect`
+  `g`→WidgetDrawerItemVisual; `WidgetItemTouchHandler` `n`→PageTouchHandler
+  (smali `f/f/n`); `WidgetItemBackground`+`FolderItemBackground` 13×
+  `C0092c`→`DropIndicatorState.C0092c` each (JADX misattribution; smali
+  `@Override`/structure proof); `FolderItemState`
+  `WorkspaceShortcutItem`→`FolderShortcutItem`.
+- Cap lesson repeated: occurrence counts from raw text (13, not grep's
+  line-count 12) and smali inventories again drove the fix set; two script
+  aborts on count mismatch caught stale expectations, not wrong targets.
+- Output: `docs/build-output-iter45.txt`. 20 files CLEAN. Regressions:
+  none. Confidence: HIGH throughout.
+
 ## Iteration 39 — parallel round #9: provider, renderables, spring twins [S]
 
 - Three investigators (smali descriptors + ledger + twins, all verified).

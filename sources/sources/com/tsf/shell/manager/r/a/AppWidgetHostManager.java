@@ -6,6 +6,7 @@ import android.appwidget.AppWidgetProviderInfo;
 import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
+import com.tsf.shell.f.i.c.AppPreviewLabel;
 import android.database.ContentObserver;
 import android.net.Uri;
 import android.os.Build;
@@ -105,7 +106,7 @@ public class AppWidgetHostManager implements com.censivn.C3DEngine.b.c.ActivityR
     }
 
     @SuppressLint({"NewApi"})
-    public void a(final AppWidgetManager appWidgetManager, final f fVar, final int i, final int i2) {
+    public void a(final AppWidgetManager appWidgetManager, final AppPreviewLabel fVar, final int i, final int i2) {
         com.censivn.C3DEngine.C3DEngine.a().a(new Runnable() { // from class: com.tsf.shell.manager.r.a.AppWidgetHostManager.2
             @Override // java.lang.Runnable
             public void run() {

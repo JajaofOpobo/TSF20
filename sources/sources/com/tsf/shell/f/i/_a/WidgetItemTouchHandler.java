@@ -7,6 +7,7 @@ import com.censivn.C3DEngine.b.f.IRenderable;
 import com.tsf.b;
 import com.tsf.shell.f.e.WidgetMatchResizeController;
 import com.tsf.shell.f.f.PageTouchHandler;
+import com.tsf.shell.f.f.PageTouchHandler;
 import com.tsf.shell.manager.action.GestureHandler;
 import com.tsf.shell.manager.d.HitTargetManager;
 import com.tsf.shell.utils.HapticFeedbackManager;
@@ -15,7 +16,7 @@ import java.util.ArrayList;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class WidgetItemTouchHandler extends com.censivn.C3DEngine.b.d.MouseEventListener {
-    public static n a;
+    public static PageTouchHandler a;
     public float b;
     public float d;
     boolean e;

@@ -1,9 +1,10 @@
 package com.tsf.shell.f.f;
 
+import com.tsf.shell.manager.app.LauncherAppInfo;
 import java.util.ArrayList;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
-public class ItemTransitionManager extends TransitionManager<l> {
+public class ItemTransitionManager extends TransitionManager<PageTransitionEffect> {
     public Object a;
     private boolean b;
     private boolean c;
@@ -33,7 +34,7 @@ public class ItemTransitionManager extends TransitionManager<l> {
     }
 
     /* JADX INFO: renamed from: a, reason: avoid collision after fix types in other method */
-    public void a2(l lVar) {
+    public void a2(PageTransitionEffect lVar) {
         if (lVar.a()) {
             j.a(this.a, 2);
         } else {
@@ -44,10 +45,10 @@ public class ItemTransitionManager extends TransitionManager<l> {
 
     @Override // com.tsf.shell.f.f.TransitionManager
     /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
-    public void a(l lVar) {
+    public void a(PageTransitionEffect lVar) {
     }
 
-    public void c(l lVar) {
+    public void c(PageTransitionEffect lVar) {
         if (this.b) {
             e();
             a((TransitionRenderer) lVar);
