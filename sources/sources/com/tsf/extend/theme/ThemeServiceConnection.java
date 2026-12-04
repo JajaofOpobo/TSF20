@@ -9,7 +9,7 @@ import android.os.IBinder;
 public class ThemeServiceConnection {
     private static ThemeServiceConnection a;
     private com.tsf.extend.base.c.ServiceBinderB b;
-    private A c;
+    private a c;
     private boolean d;
     private ServiceConnection e = new ServiceConnection() { // from class: com.tsf.extend.theme.ThemeServiceConnection.1
         @Override // android.content.ServiceConnection
@@ -68,7 +68,7 @@ public class ThemeServiceConnection {
         return null;
     }
 
-    public void a(A aVar) {
+    public void a(a aVar) {
         this.c = aVar;
     }
 

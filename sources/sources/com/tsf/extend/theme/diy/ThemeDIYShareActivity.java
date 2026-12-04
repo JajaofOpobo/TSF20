@@ -28,8 +28,8 @@ public class ThemeDIYShareActivity extends CustomActivity {
     private JSONObject e = null;
     private JSONObject f = null;
     private JSONObject g = null;
-    private aq h = null;
-    private o k = null;
+    private AbstractThemeProvider h = null;
+    private ThemeLoadingDialog k = null;
 
     class a extends BroadcastReceiver {
         a() {
@@ -38,7 +38,7 @@ public class ThemeDIYShareActivity extends CustomActivity {
         @Override // android.content.BroadcastReceiver
         public void onReceive(Context context, Intent intent) {
             if (!TextUtils.isEmpty(ThemeDIYShareActivity.this.i)) {
-                ah.a().a(ThemeDIYShareActivity.this.i, 2, true);
+                ThemeInstallManager.a().a(ThemeDIYShareActivity.this.i, 2, true);
             }
             ThemeDIYShareActivity.this.finish();
         }
@@ -82,13 +82,13 @@ public class ThemeDIYShareActivity extends CustomActivity {
             this.e = new JSONObject(getIntent().getStringExtra("cml.intent.extra.APPLY_DATA"));
             this.f = this.e.getJSONObject("SHOW_SHARE_TIP");
             this.g = this.e.optJSONObject("upload_wallpaper_data");
-            this.h = aq.a(this.f);
+            this.h = AbstractThemeProvider.a(this.f);
             if (this.f == null || this.g == null || this.h == null) {
                 finish();
             } else {
                 this.i = UUID.randomUUID().toString();
-                ah.a().b(this.i);
-                ah.a().a(this.i, 12);
+                ThemeInstallManager.a().b(this.i);
+                ThemeInstallManager.a().a(this.i, 12);
             }
         } catch (JSONException e) {
             finish();

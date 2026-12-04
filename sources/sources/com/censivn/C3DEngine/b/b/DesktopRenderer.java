@@ -25,8 +25,8 @@ public class DesktopRenderer extends BaseRenderable {
     private TouchState h = new TouchState();
 
     /* JADX INFO: Access modifiers changed from: private */
-    public IRenderableContainer a(IRenderable iVar) {
-        if ((iVar instanceof f) && iVar.parent() != null && iVar.parent() == this) {
+    public AbstractPanelRenderer a(IRenderable iVar) {
+        if ((iVar instanceof AbstractPanelRenderer) && iVar.parent() != null && iVar.parent() == this) {
             return (AbstractPanelRenderer) iVar;
         }
         if (iVar.parent() != null && (iVar.parent() instanceof IRenderable)) {
@@ -52,7 +52,7 @@ public class DesktopRenderer extends BaseRenderable {
                 if (this.d != null && this.ZoomRenderer.getMouseEventListener() != null) {
                     this.b = this.ZoomRenderer.getMouseEventListener();
                     this.TouchState.e(motionEvent);
-                    f fVarA = c.this.a(this.d);
+                    AbstractPanelRenderer fVarA = c.this.a(this.d);
                     if (fVarA != null && fVarA.k()) {
                         c.this.b(this.d);
                     }
@@ -268,7 +268,7 @@ public class DesktopRenderer extends BaseRenderable {
         }
     }
 
-    private boolean a(Number3d number3d, i iVar) {
+    private boolean a(Number3d number3d, IRenderable iVar) {
         b layoutParams = iVar.getLayoutParams();
         float f = iVar.position().y + number3d.y;
         return layoutParams.i + f <= ((float) ScreenConstants.I) && layoutParams.k + f >= ((float) (-ScreenConstants.I));

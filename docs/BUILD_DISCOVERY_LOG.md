@@ -811,6 +811,32 @@ Verified each against smali/v382/ledger before touching:
 - Output: `docs/build-output-iter43.txt`. Regressions: none. Confidence:
   HIGH throughout.
 
+## Iteration 44 — theme/wallpaper/base sweep [S]
+
+- One investigator launched for ThemeShareDialog but never returned; all
+  sites below were verified directly against smali twins + ledger.
+- Theme cluster: `RoundedDrawable` self-type ×11 (`base/view/e`);
+  `ThemeServiceConnection` inner-`a`; `ThemeLocalProvider` self (`ai`);
+  `ThemeSearchListPage` BaseDataProvider interface, `t`→ThemeBaseAdapter,
+  `B`→`b`; `ThemeTagFilter` `e`→ThemeHeadProvider; `AbstractThemeProvider`
+  self-return; `ThemeDIYShareActivity` aq/o/ah; `ThemeDialogFragment`
+  self-type (`extend/e`) incl. 8 `e.this`; `ThemeShareDialog` inner-`a`,
+  `al`→ThemeShareAdapter, `a.SvgParser`→`ConfigConstants.e`.
+- Base cluster: `PullToRefreshBase` `A`→enum `a`; `wallpaper/z`+`r`
+  BaseDataProvider FQNs; `wallpaper/v` 14 sites; `LogWriter` self +
+  `c`→PreferencesHelper; `PreferencesHelper`/`InstallReferrerHandler`/
+  `LruCacheManager`/`BitmapCacheHelper` self-types (incl. 4 `a.this`,
+  `b.a()`→LruCacheManager); `ShareIntentHandler` `j.a`→ThemeShareHandler.a.
+- C3DEngine/shell: `ShellBackgroundRenderer` `A`→inner `a` + smali-proven
+  `new a()` (tree had impossible `new ShellCoreInterface()`);
+  `VButtonItem` `b`→AltSpriteItemData; `DesktopRenderer` return/instanceof
+  →AbstractPanelRenderer + `i`→IRenderable; `HorizontalPageRenderer`
+  5×`i`→IRenderable + `j`→BaseRenderable; `GestureDetector` `c`→
+  OnGestureListener, `InterfaceC0023b`→OnDoubleTapListener, ctor/assign
+  JADX variable corruptions.
+- Output: `docs/build-output-iter44.txt`. 24 files CLEAN. Regressions:
+  none. Confidence: HIGH throughout.
+
 ## Iteration 39 — parallel round #9: provider, renderables, spring twins [S]
 
 - Three investigators (smali descriptors + ledger + twins, all verified).

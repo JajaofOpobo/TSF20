@@ -24,7 +24,7 @@ public class ThemeShareDialog extends Dialog {
     private Context a;
     private int b;
     private GridView c;
-    private A d;
+    private a d;
 
     public interface a {
         void a();
@@ -105,7 +105,7 @@ public class ThemeShareDialog extends Dialog {
         this.c.setAdapter((ListAdapter) c(z));
     }
 
-    public void a(A aVar) {
+    public void a(a aVar) {
         this.d = aVar;
         if (this.c != null) {
             this.c.setOnItemClickListener(new AdapterView.OnItemClickListener() { // from class: com.tsf.extend.theme.ThemeShareDialog.2
@@ -118,7 +118,7 @@ public class ThemeShareDialog extends Dialog {
         }
     }
 
-    private al c(boolean z) throws Throwable {
+    private ThemeShareAdapter c(boolean z) throws Throwable {
         ArrayList arrayList = new ArrayList();
         List<ResolveInfo> listA = a(this.a, "text/plain");
         Map<String, com.tsf.extend.ConfigConstants> mapA = com.tsf.extend.ThemeCacheManager.a(this.a);
@@ -129,7 +129,7 @@ public class ThemeShareDialog extends Dialog {
             String str = resolveInfo.activityInfo.packageName;
             com.tsf.extend.ConfigConstants aVar = mapA.get(str);
             if (!z || (!str.contains("com.google.android.apps.plus") && !str.contains("com.facebook.katana"))) {
-                if (aVar != null && com.tsf.extend.a.SvgParser(aVar.a())) {
+                if (aVar != null && com.tsf.extend.ConfigConstants.e(aVar.a())) {
                     arrayList.add(i, anVar);
                     i++;
                 } else {

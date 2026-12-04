@@ -116,8 +116,8 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
         super.setOnDismissListener((DialogInterface.OnDismissListener) new WeakReference(new DialogInterface.OnDismissListener() { // from class: com.tsf.extend.ThemeDialogFragment.1
             @Override // android.content.DialogInterface.OnDismissListener
             public void onDismiss(DialogInterface dialogInterface) {
-                e.this.w = null;
-                e.this.x = null;
+                ThemeDialogFragment.this.w = null;
+                ThemeDialogFragment.this.x = null;
                 if (onDismissListener != null) {
                     onDismissListener.onDismiss(dialogInterface);
                 }
@@ -243,9 +243,9 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
                     @Override // android.view.View.OnClickListener
                     public void onClick(View view) {
                         if (onClickListener != null) {
-                            onClickListener.onClick(e.this, i2);
+                            onClickListener.onClick(ThemeDialogFragment.this, i2);
                         }
-                        e.this.dismiss();
+                        ThemeDialogFragment.this.dismiss();
                     }
                 });
                 break;
@@ -255,7 +255,7 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
                 this.r.setOnClickListener(new View.OnClickListener() { // from class: com.tsf.extend.ThemeDialogFragment.2
                     @Override // android.view.View.OnClickListener
                     public void onClick(View view) {
-                        e.this.a(onClickListener, i2);
+                        ThemeDialogFragment.this.a(onClickListener, i2);
                     }
                 });
                 break;
@@ -326,7 +326,7 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
             this.b = i;
         }
 
-        public void a(e eVar) {
+        public void a(ThemeDialogFragment eVar) {
             if (this.d != null) {
                 eVar.a(this.d);
             } else {
@@ -401,8 +401,8 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
             return this;
         }
 
-        public e a() {
-            e eVar = this.a.b == 0 ? new e(this.a.a) : new e(this.a.a, this.a.b);
+        public ThemeDialogFragment a() {
+            ThemeDialogFragment eVar = this.a.b == 0 ? new ThemeDialogFragment(this.a.a) : new ThemeDialogFragment(this.a.a, this.a.b);
             this.a.a(eVar);
             eVar.setCancelable(this.a.m);
             if (this.a.m) {
@@ -444,7 +444,7 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
 
             @Override // android.view.animation.Animation.AnimationListener
             public void onAnimationEnd(Animation animation) {
-                e.this.x = null;
+                ThemeDialogFragment.this.x = null;
             }
         });
         d().startAnimation(this.x);
@@ -466,8 +466,8 @@ public class ThemeDialogFragment extends BaseDialog implements DialogInterface {
 
             @Override // android.view.animation.Animation.AnimationListener
             public void onAnimationEnd(Animation animation) {
-                e.this.b(onClickListener, i2);
-                e.this.w = null;
+                ThemeDialogFragment.this.b(onClickListener, i2);
+                ThemeDialogFragment.this.w = null;
             }
         });
         d().startAnimation(this.w);

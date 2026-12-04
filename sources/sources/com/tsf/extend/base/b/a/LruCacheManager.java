@@ -6,12 +6,12 @@ import java.io.Serializable;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class LruCacheManager {
-    private static b a = null;
+    private static LruCacheManager a = null;
     private LruCache<String, Object> b;
 
-    public static synchronized b a() {
+    public static synchronized LruCacheManager a() {
         if (a == null) {
-            a = new b();
+            a = new LruCacheManager();
         }
         return a;
     }

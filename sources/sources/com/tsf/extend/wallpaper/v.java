@@ -38,7 +38,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
     private View g;
     private A h;
     private List<w> i;
-    private List<a.b> j;
+    private List<BaseDataProvider.b> j;
     private String k;
     private q l;
     private boolean m;
@@ -73,7 +73,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
             @Override // com.tsf.extend.base.widget.pulltorefresh.PullToRefreshAndLoadMoreListView.a
             public void a() {
                 v.this.c = System.currentTimeMillis();
-                a.b bVar = v.this.a ? a.b.LoadCache : a.b.Refresh;
+                BaseDataProvider.b bVar = v.this.a ? BaseDataProvider.b.LoadCache : BaseDataProvider.b.Refresh;
                 v.this.b = v.this.new b(bVar);
                 z.h().a(v.this.b, bVar);
             }
@@ -138,7 +138,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
         ListView listView = this.ResourceIds.getListView();
         int childCount = listView.getChildCount();
         for (int i2 = 0; i2 < childCount; i2++) {
-            a.b bVar = (a.b) listView.getChildAt(i2).getTag();
+            BaseDataProvider.b bVar = (BaseDataProvider.b) listView.getChildAt(i2).getTag();
             if (bVar != null) {
                 bVar.d.setText(((String) map.get(Integer.valueOf(bVar.a.a()))) + " " + this.k);
             }
@@ -187,10 +187,10 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
         }
     }
 
-    private class b implements a.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> {
-        private a.b b;
+    private class b implements BaseDataProvider.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> {
+        private BaseDataProvider.b b;
 
-        public b(a.b bVar) {
+        public b(BaseDataProvider.b bVar) {
             this.b = bVar;
         }
 
@@ -274,7 +274,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
         }
 
         /* JADX INFO: renamed from: com.tsf.extend.wallpaper.v$a$a, reason: collision with other inner class name */
-        class C0072a implements a.InterfaceC0048a<Pair<String, Bitmap>> {
+        class C0072a implements BaseDataProvider.InterfaceC0048a<Pair<String, Bitmap>> {
             C0072a() {
             }
 
@@ -321,7 +321,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
         long jCurrentTimeMillis = System.currentTimeMillis();
         if (Math.abs(this.p - jCurrentTimeMillis) >= 1000) {
             this.p = jCurrentTimeMillis;
-            a.b bVar = (a.b) view.getTag();
+            BaseDataProvider.b bVar = (BaseDataProvider.b) view.getTag();
             if (bVar != null && bVar.a != null) {
                 WallpaperCategoryList wallpaperCategoryList = (WallpaperCategoryList) LayoutInflater.from(this.e).inflate(ResourceIds.C0052f.wallpaper_category_list, (ViewGroup) null);
                 wallpaperCategoryList.a(this.e, bVar.a, this.o);
@@ -341,7 +341,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
     public void onScroll(AbsListView absListView, int i, int i2, int i3) {
         View childAt;
         int height = absListView.getHeight();
-        Iterator<a.b> it = this.j.iterator();
+        Iterator<BaseDataProvider.b> it = this.j.iterator();
         while (it.hasNext()) {
             it.next().b.a(height);
         }
@@ -368,7 +368,7 @@ public class v extends FrameLayout implements View.OnClickListener, AbsListView.
             this.ResourceIds.removeAllViews();
         }
         if (this.j != null) {
-            for (a.b bVar : this.j) {
+            for (BaseDataProvider.b bVar : this.j) {
                 if (bVar.b != null) {
                     bVar.b.setBitmap(null);
                 }

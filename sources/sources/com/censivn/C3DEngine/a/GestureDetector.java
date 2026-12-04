@@ -18,8 +18,8 @@ public class GestureDetector {
     private int g;
     private int h;
     private final Handler j;
-    private final c k;
-    private InterfaceC0023b l;
+    private final OnGestureListener k;
+    private OnDoubleTapListener l;
     private boolean m;
     private boolean n;
     private boolean o;
@@ -166,7 +166,7 @@ public class GestureDetector {
         } else {
             this.j = new a();
         }
-        this.k = cVar;
+        this.k = onGestureListener;
         if (onGestureListener instanceof OnDoubleTapListener) {
             a((OnDoubleTapListener) onGestureListener);
         }
@@ -192,7 +192,7 @@ public class GestureDetector {
     }
 
     public void a(OnDoubleTapListener onDoubleTapListener) {
-        this.l = interfaceC0023b;
+        this.l = onDoubleTapListener;
     }
 
     public void a() {

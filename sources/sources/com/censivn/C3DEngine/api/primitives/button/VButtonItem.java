@@ -5,13 +5,14 @@ import com.censivn.C3DEngine.api.element.Number3d;
 import com.censivn.C3DEngine.api.element.PositionNumber3d;
 import com.censivn.C3DEngine.api.event.VMouseEventListener;
 import com.censivn.C3DEngine.api.tween.TweenTarget.VTweenTarget;
+import com.censivn.C3DEngine.b.f._a.AltSpriteItemData;
 import com.censivn.C3DEngine.b.f.sprite.SpriteItemData;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class VButtonItem implements VTweenTarget {
-    public b vTarget;
+    public AltSpriteItemData vTarget;
 
-    public VButtonItem(b bVar) {
+    public VButtonItem(AltSpriteItemData bVar) {
         this.vTarget = bVar;
     }
 

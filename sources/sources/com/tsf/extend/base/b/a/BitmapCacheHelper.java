@@ -20,14 +20,14 @@ import java.io.UnsupportedEncodingException;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class BitmapCacheHelper {
-    private static a d = null;
+    private static BitmapCacheHelper d = null;
     private long a = 604800000;
     private File b;
     private File c;
 
-    public static synchronized a a() {
+    public static synchronized BitmapCacheHelper a() {
         if (d == null) {
-            d = new a();
+            d = new BitmapCacheHelper();
             d.b();
         }
         return d;
@@ -59,9 +59,9 @@ public class BitmapCacheHelper {
             @Override // java.lang.Runnable
             public void run() {
                 File[] fileArrListFiles;
-                if (a.this.c != null && a.this.c.exists() && (fileArrListFiles = a.this.c.listFiles()) != null) {
+                if (BitmapCacheHelper.this.c != null && BitmapCacheHelper.this.c.exists() && (fileArrListFiles = BitmapCacheHelper.this.c.listFiles()) != null) {
                     for (File file : fileArrListFiles) {
-                        if (System.currentTimeMillis() - file.lastModified() > a.this.a) {
+                        if (System.currentTimeMillis() - file.lastModified() > BitmapCacheHelper.this.a) {
                             file.delete();
                         }
                     }
@@ -86,7 +86,7 @@ public class BitmapCacheHelper {
                 }
                 return null;
             } catch (OutOfMemoryError e) {
-                b.a().b();
+                LruCacheManager.a().b();
                 return null;
             }
         } catch (UnsupportedEncodingException e2) {

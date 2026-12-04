@@ -42,7 +42,7 @@ public abstract class AbstractThemeProvider extends ThemeModel {
         }
     }
 
-    public static aq a(JSONObject jSONObject) {
+    public static AbstractThemeProvider a(JSONObject jSONObject) {
         aq aVar;
         String strOptString = jSONObject.optString("dir");
         if (strOptString == null) {

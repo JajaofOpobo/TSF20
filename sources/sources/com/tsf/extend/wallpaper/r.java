@@ -120,7 +120,7 @@ public class r extends com.tsf.extend.BaseDialog implements View.OnClickListener
         }
     }
 
-    private class A implements a.InterfaceC0048a<Pair<String, Bitmap>> {
+    private class A implements BaseDataProvider.InterfaceC0048a<Pair<String, Bitmap>> {
         private A() {
         }
 

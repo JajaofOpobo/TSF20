@@ -17,7 +17,7 @@ import java.util.Map;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class ThemeLocalProvider {
-    private static volatile ai h;
+    private static volatile ThemeLocalProvider h;
     private List<ThemeModel> a = Lists.newArrayList();
     private List<ThemeModel> b = Lists.newArrayList();
     private List<ThemeModel> c = Lists.newArrayList();
@@ -26,11 +26,11 @@ public class ThemeLocalProvider {
     private boolean f = false;
     private boolean g = false;
 
-    public static ai a() {
+    public static ThemeLocalProvider a() {
         if (h == null) {
-            synchronized (ai.class) {
+            synchronized (ThemeLocalProvider.class) {
                 if (h == null) {
-                    h = new ai();
+                    h = new ThemeLocalProvider();
                 }
             }
         }

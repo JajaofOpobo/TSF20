@@ -38,7 +38,7 @@ public abstract class PullToRefreshBase<T extends View> extends LinearLayout {
     private boolean p;
     private boolean q;
     private Interpolator r;
-    private A s;
+    private a s;
     private com.tsf.extend.base.widget.pulltorefresh.a.LoadingLayout t;
     private com.tsf.extend.base.widget.pulltorefresh.a.LoadingLayout u;
     private e<T> v;
@@ -127,7 +127,7 @@ public abstract class PullToRefreshBase<T extends View> extends LinearLayout {
         b(context, (AttributeSet) null);
     }
 
-    public PullToRefreshBase(Context context, b bVar, A aVar) {
+    public PullToRefreshBase(Context context, b bVar, a aVar) {
         super(context);
         this.h = false;
         this.i = j.RESET;

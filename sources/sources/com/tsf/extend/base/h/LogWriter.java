@@ -6,21 +6,21 @@ import java.util.LinkedHashSet;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class LogWriter extends AbstractLogProvider {
-    private static a b;
+    private static LogWriter b;
     private static SimpleDateFormat d = new SimpleDateFormat("\r\n\r\nyyyy-MM-dd HH:mm:ss.Z : ");
-    private final c c = c.a();
+    private final PreferencesHelper c = PreferencesHelper.a();
 
     private LogWriter() {
     }
 
-    public static synchronized a a() {
+    public static synchronized LogWriter a() {
         if (b == null) {
-            b = new a();
+            b = new LogWriter();
         }
         return b;
     }
 
-    public c b() {
+    public PreferencesHelper b() {
         return this.c;
     }
 

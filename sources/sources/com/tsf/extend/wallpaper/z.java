@@ -86,7 +86,7 @@ public class z extends com.tsf.extend.base.d.BaseDataProvider implements o.a {
     }
 
     @Override // com.tsf.extend.base.d.BaseDataProvider
-    protected String a(String str, a.b bVar, int i2, JSONObject jSONObject) {
+    protected String a(String str, BaseDataProvider.b bVar, int i2, JSONObject jSONObject) {
         if (e.equals(str)) {
             return r;
         }
@@ -217,7 +217,7 @@ public class z extends com.tsf.extend.base.d.BaseDataProvider implements o.a {
         return aVar;
     }
 
-    public void a(a.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> interfaceC0048a, a.b bVar, long j2, long j3, long j4, String str) {
+    public void a(BaseDataProvider.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> interfaceC0048a, BaseDataProvider.b bVar, long j2, long j3, long j4, String str) {
         String strA = a(str, j3, j4);
         JSONObject jSONObject = new JSONObject();
         try {
@@ -231,7 +231,7 @@ public class z extends com.tsf.extend.base.d.BaseDataProvider implements o.a {
         a(strA, interfaceC0048a, bVar, jSONObject);
     }
 
-    public void a(a.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> interfaceC0048a, a.b bVar, long j2, long j3, int i2, long j4, String str, int i3) {
+    public void a(BaseDataProvider.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> interfaceC0048a, BaseDataProvider.b bVar, long j2, long j3, int i2, long j4, String str, int i3) {
         String strA = a(str, j3, j4);
         JSONObject jSONObject = new JSONObject();
         try {
@@ -243,15 +243,15 @@ public class z extends com.tsf.extend.base.d.BaseDataProvider implements o.a {
         } catch (JSONException e2) {
             e2.printStackTrace();
         }
-        a(strA, interfaceC0048a, a.b.LoadMore, jSONObject);
+        a(strA, interfaceC0048a, BaseDataProvider.b.LoadMore, jSONObject);
     }
 
-    public void a(final m.a aVar, a.InterfaceC0048a<Pair<m.a, Bitmap>> interfaceC0048a, boolean z, int i2, int i3) {
+    public void a(final m.a aVar, BaseDataProvider.InterfaceC0048a<Pair<m.a, Bitmap>> interfaceC0048a, boolean z, int i2, int i3) {
         final WeakReference weakReference = new WeakReference(interfaceC0048a);
         a(new ac(true, aVar, new n.b<Bitmap>() { // from class: com.tsf.extend.wallpaper.z.1
             @Override // com.android.volley.n.b
             public void a(Bitmap bitmap) {
-                a.InterfaceC0048a interfaceC0048a2 = (a.InterfaceC0048a) weakReference.get();
+                BaseDataProvider.InterfaceC0048a interfaceC0048a2 = (BaseDataProvider.InterfaceC0048a) weakReference.get();
                 if (bitmap != null && interfaceC0048a2 != null) {
                     interfaceC0048a2.a(null, Pair.create(aVar, bitmap));
                 }
@@ -259,7 +259,7 @@ public class z extends com.tsf.extend.base.d.BaseDataProvider implements o.a {
         }, i2, i3, Bitmap.Config.ARGB_8888, new n.a() { // from class: com.tsf.extend.wallpaper.z.2
             @Override // com.android.volley.n.a
             public void a(com.android.volley.s sVar) {
-                a.InterfaceC0048a interfaceC0048a2 = (a.InterfaceC0048a) weakReference.get();
+                BaseDataProvider.InterfaceC0048a interfaceC0048a2 = (BaseDataProvider.InterfaceC0048a) weakReference.get();
                 if (interfaceC0048a2 != null) {
                     interfaceC0048a2.a(null, 0, Pair.create(aVar, null));
                 }
@@ -373,7 +373,7 @@ public class z extends com.tsf.extend.base.d.BaseDataProvider implements o.a {
         }
     }
 
-    public void a(a.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> interfaceC0048a, a.b bVar) {
+    public void a(BaseDataProvider.InterfaceC0048a<com.tsf.extend.base.b.PagedListModel> interfaceC0048a, BaseDataProvider.b bVar) {
         a(d, interfaceC0048a, bVar, (JSONObject) null);
     }
 

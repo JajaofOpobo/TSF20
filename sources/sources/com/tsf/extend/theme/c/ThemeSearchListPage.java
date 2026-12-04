@@ -30,10 +30,10 @@ import java.util.List;
 import org.json.JSONObject;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
-class d extends FrameLayout implements View.OnClickListener, a.InterfaceC0048a<List<ThemeModel>>, PersonalizationActivity.b, PersonalizationActivity.n {
+class d extends FrameLayout implements View.OnClickListener, BaseDataProvider.InterfaceC0048a<List<ThemeModel>>, PersonalizationActivity.b, PersonalizationActivity.n {
     protected PageActivity a;
     private PullToRefreshAndLoadMoreListView b;
-    private t c;
+    private ThemeBaseAdapter c;
     private List<ThemeBaseAdapter.b> d;
     private boolean e;
     private ProgressBar f;
@@ -85,7 +85,7 @@ class d extends FrameLayout implements View.OnClickListener, a.InterfaceC0048a<L
         this.g = (TextView) this.i.findViewById(ResourceIds.e.loadmore_tips);
         this.h = this.i.findViewById(ResourceIds.e.nomore_group);
         this.b.setLoadMoreView(this.i);
-        this.c = new B(getContext(), this.d, this);
+        this.c = new b(getContext(), this.d, this);
         this.b.setAdapter(this.c);
         if (this.a instanceof PersonalizationActivity) {
             ((PersonalizationActivity) this.a).a((PersonalizationActivity.b) this);

@@ -5,16 +5,16 @@ import com.tsf.extend.AppContextHolder;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class PreferencesHelper {
-    private static c a;
+    private static PreferencesHelper a;
     private SharedPreferences b = AppContextHolder.b().getApplicationContext().getSharedPreferences("cm_launcher_pref", 0);
 
     private PreferencesHelper() {
     }
 
-    public static c a() {
-        synchronized (c.class) {
+    public static PreferencesHelper a() {
+        synchronized (PreferencesHelper.class) {
             if (a == null) {
-                a = new c();
+                a = new PreferencesHelper();
             }
         }
         return a;

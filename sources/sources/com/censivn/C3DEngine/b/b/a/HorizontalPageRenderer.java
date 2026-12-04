@@ -30,7 +30,7 @@ public class HorizontalPageRenderer extends BaseRenderable {
     private boolean r = true;
     private BaseRenderable c = new BaseRenderable() { // from class: com.censivn.C3DEngine.b.b.ScreenConstants.e.1
         @Override // com.censivn.C3DEngine.b.f.IRenderable
-        public void onChildMeasure(i iVar) {
+        public void onChildMeasure(IRenderable iVar) {
             a();
         }
 
@@ -39,7 +39,7 @@ public class HorizontalPageRenderer extends BaseRenderable {
             int iNumChildren = numChildren();
             float fMaxY2 = 0.0f;
             for (int i = 0; i < iNumChildren; i++) {
-                i childAt = getChildAt(i);
+                IRenderable childAt = getChildAt(i);
                 if (childAt.visible()) {
                     fMaxY2 += childAt.maxY() - childAt.minY();
                 }
@@ -72,7 +72,7 @@ public class HorizontalPageRenderer extends BaseRenderable {
                 if (this.h) {
                     float[] fArrA = x.a(motionEvent);
                     this.g = HorizontalPageRenderer.this.d.calTouchCollision(fArrA[0], fArrA[1]);
-                    i hittingTarget = HorizontalPageRenderer.this.getHittingTarget(fArrA[0], fArrA[1], true);
+                    IRenderable hittingTarget = HorizontalPageRenderer.this.getHittingTarget(fArrA[0], fArrA[1], true);
                     if (hittingTarget != null && hittingTarget.getMouseEventListener() != null) {
                         this.d = hittingTarget.getMouseEventListener();
                         this.d.e(motionEvent);
@@ -462,7 +462,7 @@ public class HorizontalPageRenderer extends BaseRenderable {
         }
     }
 
-    public void a(j jVar) {
+    public void a(BaseRenderable jVar) {
         if (jVar.parent() != null) {
             jVar.removeFromParent();
         }
@@ -473,7 +473,7 @@ public class HorizontalPageRenderer extends BaseRenderable {
     }
 
     @Override // com.censivn.C3DEngine.b.f.IRenderable
-    public void onChildMeasure(i iVar) {
+    public void onChildMeasure(IRenderable iVar) {
         if (getChildIndexOf(iVar) != -1) {
             g();
         }
@@ -497,7 +497,7 @@ public class HorizontalPageRenderer extends BaseRenderable {
             if (renderChildren()) {
                 int size = children().size();
                 for (int i = 0; i < size; i++) {
-                    i iVar = children().get(i);
+                    IRenderable iVar = children().get(i);
                     onDrawChildStart(iVar);
                     if (iVar.getRendererVisibility()) {
                         iVar.dispatchDraw();

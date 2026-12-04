@@ -14,9 +14,9 @@ import com.tsf.extend.theme.ThemeShareHandler;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class ShareIntentHandler extends BaseShareHandler {
-    private j.a f;
+    private ThemeShareHandler.a f;
 
-    public ShareIntentHandler(Context context, Intent intent, j.a aVar) {
+    public ShareIntentHandler(Context context, Intent intent, ThemeShareHandler.a aVar) {
         super(context, intent, null, null);
         this.f = aVar;
     }

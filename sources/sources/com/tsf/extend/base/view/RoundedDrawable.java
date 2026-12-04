@@ -55,15 +55,15 @@ public class RoundedDrawable extends Drawable {
         this.i.setStrokeWidth(this.r);
     }
 
-    public static e a(Bitmap bitmap) {
+    public static RoundedDrawable a(Bitmap bitmap) {
         if (bitmap != null) {
-            return new e(bitmap);
+            return new RoundedDrawable(bitmap);
         }
         return null;
     }
 
     public static Drawable a(Drawable drawable) {
-        if (drawable != null && !(drawable instanceof e)) {
+        if (drawable != null && !(drawable instanceof RoundedDrawable)) {
             if (drawable instanceof LayerDrawable) {
                 LayerDrawable layerDrawable = (LayerDrawable) drawable;
                 int numberOfLayers = layerDrawable.getNumberOfLayers();
@@ -74,7 +74,7 @@ public class RoundedDrawable extends Drawable {
             }
             Bitmap bitmapB = b(drawable);
             if (bitmapB != null) {
-                return new e(bitmapB);
+                return new RoundedDrawable(bitmapB);
             }
             return drawable;
         }
@@ -372,7 +372,7 @@ public class RoundedDrawable extends Drawable {
         return this.g;
     }
 
-    public e a(float f, float f2, float f3, float f4) {
+    public RoundedDrawable a(float f, float f2, float f3, float f4) {
         HashSet hashSet = new HashSet(4);
         hashSet.add(Float.valueOf(f));
         hashSet.add(Float.valueOf(f2));
@@ -398,13 +398,13 @@ public class RoundedDrawable extends Drawable {
         return this;
     }
 
-    public e a(float f) {
+    public RoundedDrawable a(float f) {
         this.r = f;
         this.i.setStrokeWidth(this.r);
         return this;
     }
 
-    public e a(ColorStateList colorStateList) {
+    public RoundedDrawable a(ColorStateList colorStateList) {
         if (colorStateList == null) {
             colorStateList = ColorStateList.valueOf(0);
         }
@@ -413,12 +413,12 @@ public class RoundedDrawable extends Drawable {
         return this;
     }
 
-    public e a(boolean z) {
+    public RoundedDrawable a(boolean z) {
         this.q = z;
         return this;
     }
 
-    public e a(ImageView.ScaleType scaleType) {
+    public RoundedDrawable a(ImageView.ScaleType scaleType) {
         if (scaleType == null) {
             scaleType = ImageView.ScaleType.FIT_CENTER;
         }
@@ -429,7 +429,7 @@ public class RoundedDrawable extends Drawable {
         return this;
     }
 
-    public e a(Shader.TileMode tileMode) {
+    public RoundedDrawable a(Shader.TileMode tileMode) {
         if (this.l != tileMode) {
             this.l = tileMode;
             this.n = true;
@@ -438,7 +438,7 @@ public class RoundedDrawable extends Drawable {
         return this;
     }
 
-    public e b(Shader.TileMode tileMode) {
+    public RoundedDrawable b(Shader.TileMode tileMode) {
         if (this.m != tileMode) {
             this.m = tileMode;
             this.n = true;

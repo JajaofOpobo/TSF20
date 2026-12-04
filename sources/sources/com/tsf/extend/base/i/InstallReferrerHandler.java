@@ -4,7 +4,7 @@ import android.content.Context;
 
 /* JADX INFO: loaded from: C:\Users\Jaja\AndroidStudioProjects\TSF20\resources-Prime\classes.dex */
 public class InstallReferrerHandler {
-    private static volatile a a;
+    private static volatile InstallReferrerHandler a;
     private Context b;
     private String c = "";
     private String d = "";
@@ -15,11 +15,11 @@ public class InstallReferrerHandler {
     public interface InterfaceC0050a {
     }
 
-    public static a a() {
+    public static InstallReferrerHandler a() {
         if (a == null) {
-            synchronized (a.class) {
+            synchronized (InstallReferrerHandler.class) {
                 if (a == null) {
-                    a = new a();
+                    a = new InstallReferrerHandler();
                 }
             }
         }

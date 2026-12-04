@@ -79,7 +79,7 @@ public class ShellBackgroundRenderer {
     }
 
     private static a c(SQLiteDatabase sQLiteDatabase) {
-        A aVar = new ShellCoreInterface();
+        a aVar = new a();
         aVar.a = "";
         try {
             Cursor cursorQuery = sQLiteDatabase.query("dock", null, null, null, null, null, null);
@@ -93,7 +93,7 @@ public class ShellBackgroundRenderer {
     }
 
     private static a d(SQLiteDatabase sQLiteDatabase) {
-        A aVar = new ShellCoreInterface();
+        a aVar = new a();
         aVar.a = "";
         try {
             Cursor cursorQuery = sQLiteDatabase.query("quicklaunch", null, null, null, null, null, null);
@@ -106,7 +106,7 @@ public class ShellBackgroundRenderer {
         return aVar;
     }
 
-    private static void a(SQLiteDatabase sQLiteDatabase, ArrayList<C0076c> arrayList, A aVar, A aVar2) {
+    private static void a(SQLiteDatabase sQLiteDatabase, ArrayList<C0076c> arrayList, a aVar, a aVar2) {
         boolean z;
         Cursor cursorQuery = sQLiteDatabase.query("favorites", null, null, null, null, null, null);
         int columnIndexOrThrow = cursorQuery.getColumnIndexOrThrow("appWidgetId");

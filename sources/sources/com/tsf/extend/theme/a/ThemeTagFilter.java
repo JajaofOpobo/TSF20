@@ -31,7 +31,7 @@ public class ThemeTagFilter implements ThemeHeadFactory {
     }
 
     @Override // com.tsf.extend.theme.a.d
-    public e a() {
+    public ThemeHeadProvider a() {
         String strSubstring = "";
         String strB = com.tsf.extend.base.j.AppEnvUtils.b();
         if (TextUtils.isEmpty(strB)) {
@@ -43,7 +43,7 @@ public class ThemeTagFilter implements ThemeHeadFactory {
         return a(strSubstring);
     }
 
-    private e a(String str) {
+    private ThemeHeadProvider a(String str) {
         if (str != null) {
             if (a.contains(str.toLowerCase())) {
                 return new b();
